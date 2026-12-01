@@ -57,7 +57,8 @@ public class Vehicle {
         parkingRef.displayParkingDetails();
         parkingRef = new FourWheeler("DL-03-CC-5678", 15);
         parkingRef.displayParkingDetails();
-        System.out.println("ANANYA");
-        System.out.println("1WA25CS033");
+        System.out.println("Name:Ananya J Bhat");
+        System.out.println("USN:1WA25CS034");
+        
     }
 }
