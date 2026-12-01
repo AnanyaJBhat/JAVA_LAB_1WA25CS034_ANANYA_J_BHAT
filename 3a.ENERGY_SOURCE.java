@@ -55,5 +55,8 @@ public class Main2{
         source = new WindEnergy(12, "wind", 30000);
         System.out.println("\n--- Wind Energy Details ---");
         source.displayDetails();
+        System.out.println("Name:Ananya J Bhat");
+        System.out.println("USN:1WA25CS034");
+        
     }
 }
