@@ -75,6 +75,8 @@ public class RailwayReservationSystem {
 
         System.out.println("Thank you for using the Railway Reservation Management System!");
         scanner.close();
+         System.out.println("Name:Ananya J Bhat");
+        System.out.println("USN:1WA25CS034");
     }
 }
 
