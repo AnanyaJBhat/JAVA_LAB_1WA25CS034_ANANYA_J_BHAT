@@ -33,5 +33,8 @@ public class Simple_Student {
         System.out.println("--- Student Details ---");
         s1.display();
         s2.display();
+        System.out.println("Name:Ananya J Bhat");
+        System.out.println("USN:1WA25CS034");
+        
     }
 }
