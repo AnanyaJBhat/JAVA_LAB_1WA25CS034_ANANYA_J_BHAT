@@ -65,5 +65,7 @@ public class Main {
         TransactionReport report = new TransactionReport();
 
         report.generateReport(acc);
+        System.out.println("Name:Ananya J Bhat");
+        System.out.println("USN:1WA25CS034");
     }
 }
